@@ -1,0 +1,24 @@
+/* Show close button when menu is open */
+#sidenav-all-content.show ~ div #close-button {
+  display: block !important;
+}
+
+/* Hide menu button when menu is open */
+#sidenav-all-content.show ~ div button[aria-expanded="false"] {
+  display: none !important;
+}
+
+/* Button styling */
+.btn-icon-only.btn-rounded {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Smooth transitions */
+#sidenav-all-content.collapsing {
+  transition: height 0.2s ease;
+}
